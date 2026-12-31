@@ -1,0 +1,585 @@
+[
+  {
+    "word": "MURRAY",
+    "clue": "Australian river where AFL player Jarman Impey died in a boating accident",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "ARTETA",
+    "clue": "Arsenal manager who hinted at giving teenager Max Dowman more playing time",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "EVERTON",
+    "clue": "Premier League club that held Manchester City to a draw",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "MOYES",
+    "clue": "Everton manager who earned respite after drawing with Manchester City",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "CURRY",
+    "clue": "Golden State Warriors star paired with Anthony Davis in an NBA trade",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SPURS",
+    "clue": "Nickname of the North London club held to a draw by Brighton",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "LEEDS",
+    "clue": "Club that climbed to fourth after ending Hull's unbeaten home run",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "LONDON",
+    "clue": "City containing the Chelsea pub where an alleged drink-spiking took place",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "ENGLAND",
+    "clue": "Cricket team whose batting in a Test defeat annoyed coach Stephen Fleming",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "DIXON",
+    "clue": "British Olympic bobsleigh gold medallist whose obituary was published",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Robin Dixon obituary",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/robin-dixon-obituary-lord-glentoran-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "THUMB",
+    "clue": "Body part injured by quarterback JJ McCarthy in a loss to Detroit",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "JJ McCarthy set for tests on injured thumb after exiting Giants’ loss to Lions",
+      "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "CHELSEA",
+    "clue": "Club whose supporters received an apology from defender Wesley Fofana",
+    "topic": "sports",
+    "headline_solvable": true,
+    "source": {
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "HEAT",
+    "clue": "Extreme weather condition causing extra drinks breaks during a Test match",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "Play allowed to continue despite temperatures soaring above 40C at MCG ",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SYDNEY",
+    "clue": "Australian city hosting Jim Maxwell's final Test commentary in January",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "Jim Maxwell, ‘voice of the summer’, to retire from lead commentary role with ABC radio",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/jim-maxwell-retire-abc-radio-cricket-commentator-voice-of-the-summer",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "FRANCE",
+    "clue": "Host nation of the 2023 Rugby World Cup that boosted equity",
+    "topic": "sports",
+    "headline_solvable": false,
+    "source": {
+      "title": "The Breakdown | World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/world-rugby-butchered-rugby-world-cup-format-australia-2027",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "PETER",
+    "clue": "First name of Scottish screenwriter McDougall, subject of this obituary.",
+    "topic": "entertainment",
+    "headline_solvable": true,
+    "source": {
+      "title": "Peter McDougall obituary",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "GLASGOW",
+    "clue": "Scottish city near Greenock where McDougall set several gritty dramas.",
+    "topic": "entertainment",
+    "headline_solvable": false,
+    "source": {
+      "title": "Peter McDougall obituary",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "ORANGE",
+    "clue": "Protestant parades in which a teenage McDougall twirled a drum major's stick.",
+    "topic": "entertainment",
+    "headline_solvable": false,
+    "source": {
+      "title": "Peter McDougall obituary",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "BILLY",
+    "clue": "First name of actor Connolly, who starred in The Elephants' Graveyard.",
+    "topic": "entertainment",
+    "headline_solvable": false,
+    "source": {
+      "title": "Peter McDougall obituary",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "PRICE",
+    "clue": "Surname of the spellbinding soprano turning 100.",
+    "topic": "entertainment",
+    "headline_solvable": true,
+    "source": {
+      "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SOPRANO",
+    "clue": "High female singing voice type of Leontyne Price.",
+    "topic": "entertainment",
+    "headline_solvable": true,
+    "source": {
+      "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "WORLD",
+    "clue": "Headline says Leontyne Price changed this.",
+    "topic": "entertainment",
+    "headline_solvable": true,
+    "source": {
+      "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "TOSCA",
+    "clue": "Puccini opera in which Price made US television history in 1955.",
+    "topic": "entertainment",
+    "headline_solvable": false,
+    "source": {
+      "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "WRITER",
+    "clue": "Australian author accused of using generative AI to win literary prizes",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "CLAUDE",
+    "clue": "Anthropic desktop AI product whose test scanned some users' computers",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "GAZA",
+    "clue": "Territory where more than 75,000 Palestinians have been killed since 2023",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "GOOGLE",
+    "clue": "Tech giant whose Gemini AI model code was stolen by hackers",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models ",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "JOBS",
+    "clue": "About 3,000 of these are at risk as Poundstretcher faces administration",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "TIKTOK",
+    "clue": "Video app viewed by Adriana Retyte before her death, coroner noted",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "CUBA",
+    "clue": "Island nation whose leader vowed not to surrender after US strike",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "BURNHAM",
+    "clue": "UK prime minister who avoided strong criticism of Trump's Cuba strikes",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "DRONES",
+    "clue": "Alleged Cuban unmanned aircraft that experts deemed outdated and basic",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US ",
+      "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "HAVANA",
+    "clue": "Cuban capital where demonstrators marched after the US bombing attack",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "‘Attacking doesn’t mean help’: Cubans fear bombs will make their lives even harder",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "ACORN",
+    "clue": "Computer firm founded by Chris Curry that built the BBC Micro",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "Chris Curry obituary",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "OECD",
+    "clue": "Organisation reporting London's huge exodus of residents since 2006",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "STEEL",
+    "clue": "Metal industry in which Sanjeev Gupta was once nicknamed the saviour",
+    "topic": "current_affairs",
+    "headline_solvable": true,
+    "source": {
+      "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+      "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SHANKS",
+    "clue": "UK energy minister vowing to break the link with fossil fuels",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SOLAR",
+    "clue": "Type of rooftop energy Ukraine is adding to guard against blackouts",
+    "topic": "current_affairs",
+    "headline_solvable": false,
+    "source": {
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "STORMS",
+    "clue": "Severe weather systems threatening the US west coast",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "TAHOE",
+    "clue": "California lake whose largest ski resort closed ahead of a blizzard",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "WINDS",
+    "clue": "Wild gusts toppling trees across southern Victoria",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "MILDURA",
+    "clue": "Victorian town where temperatures reached 44.9C",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "SOPHIE",
+    "clue": "Mam ___, volunteer leader helping abuse victims in South Africa",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "Violence against women is rife in South Africa. Mam Sophie’s volunteers try to be first on the scene ",
+      "url": "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "RAND",
+    "clue": "South African currency paid for minibus taxis in Drieziek",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "Violence against women is rife in South Africa. Mam Sophie’s volunteers try to be first on the scene ",
+      "url": "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "TOXIC",
+    "clue": "Describing the concentrated chemical pollution from three petrochemical companies",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "WASTE",
+    "clue": "Growing problem of discarded batteries highlighted by a UN report",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "VAPE",
+    "clue": "Disposable device whose damaged battery likely sparked a recycling centre fire",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "PUPPY",
+    "clue": "Young canine resident Max shown in Vatican photos",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "Vatican publishes photos of new papal puppy Max",
+      "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "RATTY",
+    "clue": "Literary nickname for the water vole returning to the River Wey",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "A ‘plop’ and tiny footprints: water vole scheme brings Ratty back to the Wey ",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "NORDIC",
+    "clue": "Describing the three European capitals praised for clean air",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "FINLAND",
+    "clue": "Country where Helsinki is phasing out coal plants and combustion engines",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "OWLS",
+    "clue": "Elusive birds causing a social media scandal",
+    "topic": "other",
+    "headline_solvable": true,
+    "source": {
+      "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+      "published_date": "2026-12-29"
+    }
+  },
+  {
+    "word": "BELUGA",
+    "clue": "Whale species that clicks, whistles and squeals in murky Arctic waters",
+    "topic": "other",
+    "headline_solvable": false,
+    "source": {
+      "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+      "published_date": "2026-12-29"
+    }
+  }
+]

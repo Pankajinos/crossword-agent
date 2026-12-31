@@ -1,0 +1,149 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "BURNHAM##",
+    "###O#####",
+    "##PRICE##",
+    "#J#D##V#M",
+    "TOXIC#E#U",
+    "#B#C##R#R",
+    "#S##PETER",
+    "######O#A",
+    "######N#Y"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "UK prime minister who avoided strong criticism of Trump's Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "NORDIC",
+      "clue": "Describing the three European capitals praised for clean air",
+      "topic": "other",
+      "source": {
+        "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "PRICE",
+      "clue": "Surname of the spellbinding soprano turning 100.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "EVERTON",
+      "clue": "Premier League club that held Manchester City to a draw",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "JOBS",
+      "clue": "About 3,000 of these are at risk as Poundstretcher faces administration",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MURRAY",
+      "clue": "Australian river where AFL player Jarman Impey died in a boating accident",
+      "topic": "sports",
+      "source": {
+        "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TOXIC",
+      "clue": "Describing the concentrated chemical pollution from three petrochemical companies",
+      "topic": "other",
+      "source": {
+        "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "PETER",
+      "clue": "First name of Scottish screenwriter McDougall, subject of this obituary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Peter McDougall obituary",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    }
+  ]
+}

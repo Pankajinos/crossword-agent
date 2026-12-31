@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "parent_version": null,
+    "prompt_version": "v1",
+    "model_name": "gemini-helium",
+    "thinking_level": "low",
+    "hint_difficulty": 2,
+    "word_rarity": 2,
+    "word_length_range": [
+        4,
+        7
+    ],
+    "topic_quotas": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+    },
+    "headline_hint_balance": 0.6,
+    "clue_max_words": 14,
+    "score": null,
+    "status": "active",
+    "changelog": "Initial baseline config"
+}
